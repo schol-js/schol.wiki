@@ -8,7 +8,7 @@ Happy schol-ing! :)
 
 ### [schol-template-default](https://github.com/schol-js/schol-template-default)
 
-[![thumbnail](https://github.com/schol-js/schol-template-default/thumbnail.png?size=100)](https://schol-js.github.io/schol-template-default)
+[![thumbnail](https://github.com/schol-js/schol-template-default/thumbnail.png?size=300)](https://schol-js.github.io/schol-template-default)
 
 Default schol template. 
 
