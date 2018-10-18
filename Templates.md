@@ -13,4 +13,5 @@ Happy schol-ing! :)
 Default schol template. 
 
 **Format:** Research report 
+
 **Citation Style:** apa
